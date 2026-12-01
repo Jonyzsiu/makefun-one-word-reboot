@@ -1,8 +1,8 @@
-# makefun-one-word-monday-aldy
+# makefun-one-word-reboot
 
 [![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
-[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/Jonyzsiu/makefun-one-word-monday-aldy/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
-[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/Jonyzsiu/makefun-one-word-monday-aldy/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/Jonyzsiu/makefun-one-word-reboot/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/Jonyzsiu/makefun-one-word-reboot/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
 One Word Monday entry: a single word that sums up Monday — "reboot". Monday is the weekly reboot: the weekend powers down, Monday boots the whole system back up — alarms, inbox, meetings, all of it. It lands the feeling at once, it is fresher than the obvious "tired" / "coffee" / "ugh", and it carries a wry warmth instead of a flat label.
 
